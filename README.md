@@ -73,4 +73,4 @@ The portfolio website will link to published resources after their metadata and 
 
 ## Current status
 
-This repository is being prepared as the source for the public Resources hub. The local-computer guide and server guide are still under safety review; the server guide must be sanitized before publication.
+This repository is being prepared as the source for the public Resources hub. The Local Computer Guide is available. The Lab Server Guide remains a safe placeholder until its real infrastructure and credential details are fully sanitized.
