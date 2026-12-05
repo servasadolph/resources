@@ -8,6 +8,11 @@ The companion catalog is displayed on the portfolio website:
 
 Everything in this repository should be safe to read, reuse, adapt, and fork.
 
+## Guides
+
+- [Local Computer Setup Guide](guides/local-machine-setup/README.md) — setup for Windows, macOS, and Ubuntu computers.
+- [Lab GPU Server Guide](guides/lab-gpu-server/README.md) — server users and administration. This guide is being sanitized before publication.
+
 ## Where is each resource used?
 
 - **Local computer** — your own PC or laptop, where you install tools and connect to a server.
