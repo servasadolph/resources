@@ -11,7 +11,7 @@ Everything in this repository should be safe to read, reuse, adapt, and fork.
 ## Guides
 
 - [Local Computer Setup Guide](guides/local-machine-setup/README.md) — setup for Windows, macOS, and Ubuntu computers.
-- [Lab GPU Server Guide](guides/lab-gpu-server/README.md) — server users and administration. This guide is being sanitized before publication.
+- [Lab GPU Server Guide](guides/lab-gpu-server/README.md) — safe, generic guidance for server users and administrators.
 
 ## Where is each resource used?
 
@@ -73,4 +73,4 @@ The portfolio website will link to published resources after their metadata and 
 
 ## Current status
 
-This repository is being prepared as the source for the public Resources hub. The Local Computer Guide is available. The Lab Server Guide remains a safe placeholder until its real infrastructure and credential details are fully sanitized.
+This repository is being prepared as the source for the public Resources hub. The Local Computer Guide and the generic Lab GPU Server Guide are available. Real laboratory details and credentials are intentionally excluded.
